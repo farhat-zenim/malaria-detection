@@ -1,0 +1,127 @@
+# ============================================================================
+# CORE DEPENDENCIES FOR MALARIA DETECTION PROJECT
+# ============================================================================
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Image Processing
+Pillow>=9.0.0
+opencv-python-headless>=4.7.0
+
+# Scientific Computing
+numpy>=1.23.0
+pandas>=1.5.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Machine Learning & Metrics
+scikit-learn>=1.2.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Model Interpretability (Optional)
+captum>=0.6.0
+
+# ============================================================================
+# STREAMLIT DEPLOYMENT DEPENDENCIES
+# ============================================================================
+
+streamlit>=1.25.0
+
+# ============================================================================
+# JUPYTER NOTEBOOK (if running locally)
+# ============================================================================
+
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+ipywidgets>=8.0.0
+
+# ============================================================================
+# DEVELOPMENT & TESTING (Optional)
+# ============================================================================
+
+# Code Quality
+pytest>=7.3.0
+black>=23.0.0
+flake8>=6.0.0
+isort>=5.12.0
+
+# Type Checking
+mypy>=1.2.0
+
+# ============================================================================
+# GOOGLE COLAB SPECIFIC (Already pre-installed in Colab)
+# ============================================================================
+
+# These are already available in Colab, no need to install separately:
+# - torch
+# - torchvision
+# - numpy
+# - matplotlib
+# - pandas
+# - scikit-learn
+# - PIL (Pillow)
+# - cv2 (opencv-python)
+
+# ============================================================================
+# INSTALLATION INSTRUCTIONS
+# ============================================================================
+
+# Option 1: Install all dependencies
+# pip install -r requirements.txt
+
+# Option 2: Install only core dependencies (minimal)
+# pip install torch torchvision numpy matplotlib scikit-learn Pillow
+
+# Option 3: For Google Colab (only install missing packages)
+# !pip install captum streamlit
+
+# ============================================================================
+# VERSION NOTES
+# ============================================================================
+
+# Python Version: 3.8 or higher recommended
+# CUDA Version: 11.8+ for GPU support (optional but recommended)
+
+# For CPU-only installation (smaller size):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+# For CUDA 11.8:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+
+# ============================================================================
+# MEMORY REQUIREMENTS
+# ============================================================================
+
+# Minimum RAM: 8GB
+# Recommended RAM: 16GB+
+# GPU VRAM: 4GB+ recommended for training
+# Disk Space: ~2GB for dataset + ~500MB for libraries
+
+# ============================================================================
+# PLATFORM-SPECIFIC NOTES
+# ============================================================================
+
+# Windows: No special requirements
+# macOS: May need to install Xcode command line tools
+# Linux: Ensure CUDA drivers are properly installed for GPU support
+
+# ============================================================================
+# TROUBLESHOOTING
+# ============================================================================
+
+# If you encounter issues:
+# 1. Update pip: python -m pip install --upgrade pip
+# 2. Clear cache: pip cache purge
+# 3. Install in clean virtual environment
+# 4. Check CUDA compatibility: torch.cuda.is_available()
+
+# For M1/M2 Macs:
+# pip install torch torchvision --extra-index-url https://download.pytorch.org/whl/cpu
